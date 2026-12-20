@@ -1,0 +1,3 @@
+104|apple|grocery|80.00|10|20
+102|toy|play|100.00|90|10
+101|soap|grocery|50.00|100|10

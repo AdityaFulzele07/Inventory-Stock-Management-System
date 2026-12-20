@@ -1,0 +1,16 @@
+# Compiled object files
+*.o
+
+# Executable files
+*.exe
+
+# Google Test build files
+googletest/build/
+
+# Temporary files
+*.tmp
+*.log
+
+# VS Code settings
+.vscode/
+googletest/
