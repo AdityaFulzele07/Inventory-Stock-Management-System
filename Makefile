@@ -36,5 +36,6 @@ test: product_test.exe
 
 # Remove generated files
 clean:
-	powershell -NoProfile -Command "Remove-Item -Force -ErrorAction SilentlyContinue -Path 'src/main.o','src/product.o','src/validation.o','src/file_handler.o','src/stock.o','src/report.o','src/input.o','inventory.exe','product_test.exe'"
+	cmd /C "del /Q src\*.o inventory.exe product_test.exe 2>NUL"
+	
 .PHONY: all run test clean
